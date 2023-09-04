@@ -4,10 +4,10 @@
   "description": "a component library using react, typescript, tailwindcss, rollup, storybook, jest etc.",
   "type": "module",
   "scripts": {
-    "build": "rollup -c",
+    "build": "node init && rollup -c",
     "test": "jest",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "build-storybook": "node init && storybook build",
     "lint": "eslint src/**/*.{js,jsx,ts,tsx,json} --max-warnings=0",
     "lint:fix": "eslint --fix src/**/*.{js,jsx,ts,tsx,json}",
     "format": "prettier --write src/**/*.{js,jsx,ts,tsx,css,md,json}",
